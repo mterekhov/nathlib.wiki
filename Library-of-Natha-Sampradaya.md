@@ -1,2 +1,0 @@
-Mandala Brahmana Upanishad
-***qweqwe
