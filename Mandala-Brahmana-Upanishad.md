@@ -1,3 +1,5 @@
+[Wikipedia article](https://en.wikipedia.org/wiki/Mandala-brahmana_Upanishad)
+
 Folder "MandalaBrahmanaPanishad" holds materials which used to compile mandala_brahmana.indd
 
 ## Sanskrit texts
@@ -6,13 +8,14 @@ Name: «The yoga upanishads with the commentary of Sri Upanishad-Brahma-Yogin»
 Editors: A. Mahadeva Sastri, A.A.  
 Language: Sanskrit  
 Publisher: Adyar Library, 1920  
+Comments: This books holds yoga upanishads and Mandala Brahmana Upanishad you can find on page 311 of pdf file. This is the main text I used as sanskrit source.
 
 * _2_mandala-brahmana-sanskrit.pdf_  
 Name: «The mandala-brahmanopanishad with a commentary», Bibliotheca Sanskrita-No. 10.  
 Editors: A. Mahadeva Sastri, B.A., Panditaratnam K. Rangacharya  
 Language: Sanskrit  
 Publisher: Government oriental library series, Mysore, 1899  
-
+Comments: This books dedicated to Mandala Brahmana Upanishad. It is uses english-sanskrit with commas and other english language punctuation. Sometimes even words a separated not according to sandhi rule.
 ## English translation
 
 * 1_mandala-brahmana-english.pdf  
