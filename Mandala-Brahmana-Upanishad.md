@@ -15,7 +15,8 @@ Name: «The mandala-brahmanopanishad with a commentary», Bibliotheca Sanskrita-
 Editors: A. Mahadeva Sastri, B.A., Panditaratnam K. Rangacharya  
 Language: Sanskrit  
 Publisher: Government oriental library series, Mysore, 1899  
-Comments: This books dedicated to Mandala Brahmana Upanishad. It is uses english-sanskrit with commas and other english language punctuation. Sometimes even words a separated not according to sandhi rule.
+Comments: This book is dedicated to Mandala Brahmana Upanishad. It uses english-sanskrit with commas and other english language punctuation. Sometimes even words a separated not according to sandhi rule.
+
 ## English translation
 
 * 1_mandala-brahmana-english.pdf  
@@ -23,6 +24,7 @@ Name: «Thirty minor Upanishads»
 Translator: K. Narayanasvami Aiyar  
 Language: English  
 Publisher: Madras, 1914  
+Comments: on page 261 of pdf file you can find "Mandala Brahmana Upanishad" translation
 
 * 2_mandala-brahmana-english.pdf  
 Name: «The yoga-upanishads»  
@@ -30,6 +32,7 @@ Translator: T. R. Srinivasa Ayyangar, B.A., L.T.
 Editor: Pandit S.Subrahmanya Sastri, F.T.S  
 Language: English  
 Publisher: The Adyar Library, 1938  
+Comments: on page 262 of pdf file you can find "Mandala Brahmana Upanishad" translation
 
 ## Russian translation
 
