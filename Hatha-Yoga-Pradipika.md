@@ -38,5 +38,16 @@ Comments: Scan of ancient manuscript.
 * _1_Hatha Yoga Pradipika_russian.pdf_  
 Name: «Хатха Йога прадипика»  
 Language: Russian  
-Publisher: Raghunath Temple Sanskrit Manuscript Library
+Comments: Translation from english into russian.
+
+## English texts
+* _1_Sacred Books of the Hindus_english.pdf_  
+Name: «The Sacred Books of the Hindus Vol XV.Part III»  
+Author: Sinh Pancham  
+Language: English  
+Comments: Translation from sanskrit into english.
+
+* _2_Hatha-Yoga-Pradipika-Muktibodhananda_english.pdf_  
+Name: «Хатха Йога прадипика»  
+Language: Russian  
 Comments: Translation from english into russian.
