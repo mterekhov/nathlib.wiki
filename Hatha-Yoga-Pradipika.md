@@ -44,10 +44,13 @@ Comments: Translation from english into russian.
 * _1_Sacred Books of the Hindus_english.pdf_  
 Name: «The Sacred Books of the Hindus Vol XV.Part III»  
 Author: Sinh Pancham  
+Publisher: Panini office, Allahabad, 1915
 Language: English  
 Comments: Translation from sanskrit into english.
 
 * _2_Hatha-Yoga-Pradipika-Muktibodhananda_english.pdf_  
-Name: «Хатха Йога прадипика»  
-Language: Russian  
-Comments: Translation from english into russian.
+Name: «Hatha Yoga Pradipika. Light on Hatha Yoga»  
+Commentator: Swami Muktibodhananda  
+Publisher: Yoga Publication Trust, Munger, Bihar
+Language: English  
+Comments: Translation from sanskrit into english with comments.
