@@ -51,6 +51,6 @@ Comments: Translation from sanskrit into english.
 * _2_Hatha-Yoga-Pradipika-Muktibodhananda_english.pdf_  
 Name: «Hatha Yoga Pradipika. Light on Hatha Yoga»  
 Commentator: Swami Muktibodhananda  
-Publisher: Yoga Publication Trust, Munger, Bihar
+Publisher: Yoga Publication Trust, Munger, Bihar, 2005
 Language: English  
 Comments: Translation from sanskrit into english with comments.
