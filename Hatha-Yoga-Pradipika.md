@@ -33,3 +33,10 @@ Name: «Hatha Yoga Pradipika»
 Language: Sanskrit  
 Publisher: Raghunath Temple Sanskrit Manuscript Library, 1887AD
 Comments: Scan of ancient manuscript.
+
+## Russian texts
+* _1_Hatha Yoga Pradipika_russian.pdf_  
+Name: «Хатха Йога прадипика»  
+Language: Russian  
+Publisher: Raghunath Temple Sanskrit Manuscript Library
+Comments: Translation from english into russian.
