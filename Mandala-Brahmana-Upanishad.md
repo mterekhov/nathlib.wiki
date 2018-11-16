@@ -24,7 +24,7 @@ Name: «Thirty minor Upanishads»
 Translator: K. Narayanasvami Aiyar  
 Language: English  
 Publisher: Madras, 1914  
-Comments: on page 261 of pdf file you can find "Mandala Brahmana Upanishad" translation. This is the main source of translation into english I used.
+Comments: on page 261 of pdf file you can find "Mandala Brahmana Upanishad" translation. This is the main source of translation into english I used. But after sometime I understand that the translation is terrible and the final result makes no sense.
 
 * 2_mandala-brahmana-english.pdf  
 Name: «The yoga-upanishads»  
@@ -32,9 +32,9 @@ Translator: T. R. Srinivasa Ayyangar, B.A., L.T.
 Editor: Pandit S.Subrahmanya Sastri, F.T.S  
 Language: English  
 Publisher: The Adyar Library, 1938  
-Comments: on page 262 of pdf file you can find "Mandala Brahmana Upanishad" translation
+Comments: on page 262 of pdf file you can find "Mandala Brahmana Upanishad" translation. It's not just translation there are some interpretations, but it's great if you want to understand what does the sanskrit text means
 
 ## Russian translation
 
 * 1_mandala-brahmana-russian.pdf  
-It is the translation into russian from http://nathi.ru
+It is the translation into russian from http://nathi.ru.
