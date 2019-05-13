@@ -24,7 +24,7 @@ Name: «Thirty minor Upanishads»
 Translator: K. Narayanasvami Aiyar  
 Language: English  
 Publisher: Madras, 1914  
-Comments: on page 261 of pdf file you can find "Mandala Brahmana Upanishad" translation. This is the main source of translation into english I used. But after sometime I understand that the translation is terrible and the final result makes no sense.
+Comments: on page 261 of pdf file you can find "Mandala Brahmana Upanishad" translation. This is the main source of translation into english I used. But after sometime I understand that the translation is terrible and the final result makes no sense. Also I think that this translation into english was copy-pasted from earlier translation which was published in The Theosophist magazine in august of 1891(http://www.iapsop.com/archive/materials/theosophist/theosophist_v12_n11_august_1891.pdf)
 
 * 2_mandala-brahmana-english.pdf  
 Name: «The yoga-upanishads»  
