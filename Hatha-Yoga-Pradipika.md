@@ -1,6 +1,5 @@
 ## STATUS
-* Sanskrit/English/Transliteration finished fully
-* Russian translation not finished
+* Nothing is done yet
 
 ## Common info
 [Wikipedia](https://en.wikipedia.org/wiki/Hatha_Yoga_Pradipika) link  
