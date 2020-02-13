@@ -1,3 +1,8 @@
+## STATUS
+* English/Transliteration/Sanskrit are finished
+* Russian is not fully finished
+
+## Common info
 [Wikipedia article](https://en.wikipedia.org/wiki/Mandala-brahmana_Upanishad)
 
 Folder "MandalaBrahmanaPanishad" holds materials which used to compile mandala_brahmana.indd
