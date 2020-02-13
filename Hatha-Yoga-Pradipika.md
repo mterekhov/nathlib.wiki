@@ -1,3 +1,7 @@
+## STATUS
+Sanskrit/English/Transliteration finished fully
+Russian translation not finished
+
 [Wikipedia](https://en.wikipedia.org/wiki/Hatha_Yoga_Pradipika) link  
 Hatha Yoga Pradipika by Svami Svatmarama
 
