@@ -1,3 +1,7 @@
+## STATUS
+* Transliteration/Russian/Sanskrit are not fully finished 
+
+## Common info
 Folder "SiddhaSiddhantaPaddhati" holds materials which used to compile siddhasiddhanta.indd
 
 ## Sanskrit texts
