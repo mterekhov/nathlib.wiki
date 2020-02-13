@@ -1,1 +1,1 @@
-This repository is mine investigation of Nathas texts
+This repository is my investigation of Nathas texts
