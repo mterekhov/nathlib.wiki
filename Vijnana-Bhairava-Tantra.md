@@ -2,7 +2,7 @@
 * Everything is in progress
 
 ## Common info
-[Wikipedia article](https://en.wikipedia.org/wiki/Vijñāna_Bhairava_Tantra)
+[Wikipedia article](https://en.wikipedia.org/wiki/Vijñāna_Bhairava_Tantra). This text holds 112 types of dharana. 26th verse is the description of first technique.
 
 Folder "VijnanaBhairavaTantra" holds materials which used to compile VijnanaBhairavaTantra.indd
 
